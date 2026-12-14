@@ -90,6 +90,8 @@ html.umd-js .umsh-sheet:not(.is-in) .um-strip-wrap,html.umd-js .umsh-sheet:not(.
   .umd-search svg{width:14px;height:14px}
   .umd-search input{font-size:13.5px;padding:4px 0}
   .umsh-sheet{border-radius:22px 22px 0 0}
+  html.umd-js .umsh-sheet:not(.is-in) .um-strip-wrap,html.umd-js .umsh-sheet:not(.is-in) .um-strip-card,html.umd-js .umsh-sheet:not(.is-in) #umTabsSec{opacity:1;transform:none}
+  .umsh-sheet{background:#F5F7FB}
   .app.public-mode .um-mob-dock{background:rgba(11,27,56,.98)!important}
   .app.public-mode .umfaq{grid-template-columns:1fr}
 }
