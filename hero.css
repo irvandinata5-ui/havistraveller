@@ -67,7 +67,7 @@ html.umd-js .umsh-sheet:not(.is-in) .um-strip-wrap,html.umd-js .umsh-sheet:not(.
   .umd-stage{background:linear-gradient(180deg,#1a1a0b,#2b2810)}
   .app.public-mode .umd .umd-title{top:clamp(74px,10.5svh,96px);left:18px;right:18px;transform:translate3d(0,calc(var(--p) * 64svh),0)}
   .app.public-mode .umd .umd-title h1{font-size:14.6vw;line-height:.96}
-  .app.public-mode .umd .umd-title p{font-size:13.5px;font-weight:500;line-height:1.45;max-width:300px;margin-top:10px;opacity:clamp(0,calc(1 - var(--p) * 8),1);color:#fff;text-shadow:0 1px 14px rgba(10,16,40,.7)}
+  .app.public-mode .umd .umd-title p{font-size:12px;font-weight:500;line-height:1.45;max-width:300px;margin-top:10px;opacity:clamp(0,calc(1 - var(--p) * 8),1);color:#fff;text-shadow:0 1px 14px rgba(10,16,40,.7)}
   .umd-lamp{width:8%;height:4.5%}
   .umd-lamp-a{left:31.8%;top:74.6%}
   .umd-lamp-b{left:42.9%;top:74.7%}
