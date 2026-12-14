@@ -62,7 +62,7 @@ html.umd-js .umsh-sheet:not(.is-in) .um-strip-wrap,html.umd-js .umsh-sheet:not(.
 @media(max-width:720px){
   .umd{height:240vh}
   .umd-box{width:max(100cqw,56.25cqh);height:max(100cqh,177.78cqw)}
-  .umd-box{top:calc(50% - 88px)}
+  .umd-box{top:calc(50% - 56px)}
   .umd-stage{height:100vh;height:100svh}
   .umd-stage{background:linear-gradient(180deg,#1a1a0b,#2b2810)}
   .app.public-mode .umd .umd-title{top:clamp(74px,10.5svh,96px);left:18px;right:18px;transform:translate3d(0,calc(var(--p) * 64svh),0)}
