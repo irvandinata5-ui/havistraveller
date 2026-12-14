@@ -74,7 +74,7 @@ html.umd-js .umsh-sheet:not(.is-in) .um-strip-wrap,html.umd-js .umsh-sheet:not(.
   .umd-beam{left:8%;top:72%;width:58%;height:16%}
   .umd-spill{left:6%;top:78%;width:66%;height:16%}
   .umd-jeep{transform-origin:40% 78%}
-  .umd-dock{top:calc(clamp(74px,10.5svh,96px) + 56vw + 96px);bottom:auto;left:18px;transform:translate(0,calc(var(--a) * 24px));flex-wrap:nowrap;border-radius:999px;width:max-content;max-width:calc(100% - 36px);padding:4px;gap:6px}
+  .umd-dock{top:auto;bottom:86px;left:18px;transform:translate(0,calc(var(--a) * 24px));flex-wrap:nowrap;border-radius:999px;width:max-content;max-width:calc(100% - 36px);padding:4px;gap:6px}
   .umd-search{flex:0 0 auto;width:40px;height:40px;padding:0;justify-content:center;gap:0;cursor:pointer;transition:width .3s ease}
   .umd-search:focus-within{flex:1 1 0;width:auto;justify-content:flex-start;padding-left:10px;gap:5px}
   .umd-search input{width:0;flex:0 1 auto;min-width:0;opacity:0;padding:0;transition:opacity .2s}
