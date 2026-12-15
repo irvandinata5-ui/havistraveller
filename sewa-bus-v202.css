@@ -156,7 +156,7 @@
   .sh-hero-teks h1{font-size:34px}
   .sh-h2{font-size:24px;margin-bottom:18px}
   .sh-grid{grid-template-columns:minmax(0,1fr);gap:34px}
-  .sh-spek-head{flex-direction:column;gap:6px}
+  .sh-spek-head{flex-direction:column;gap:6px;margin-bottom:24px}
   .sh-spek-head .sh-btn,.sh-hero-teks .sh-btn{width:100%}
   .sh-spek{gap:16px 14px}
   .sh-lain{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
