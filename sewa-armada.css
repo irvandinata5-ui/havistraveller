@@ -60,7 +60,7 @@
 .um-mob-dock{grid-template-columns:repeat(4,minmax(0,1fr))!important}
 .um-arm-foto{cursor:pointer}
 .sw-kunci,.sw-kunci body{overflow:hidden!important}
-.sw-lapis{position:fixed;inset:0;z-index:9500;background:rgba(10,22,46,.55);display:flex;justify-content:center;align-items:flex-start;padding:24px 16px;overflow:hidden;animation:swMasuk .2s ease}
+.sw-lapis{position:fixed;inset:0;z-index:2147483000;background:rgba(10,22,46,.55);display:flex;justify-content:center;align-items:flex-start;padding:24px 16px;overflow:hidden;animation:swMasuk .2s ease}
 @keyframes swMasuk{from{opacity:0}to{opacity:1}}
 .sw-lapis-box{background:#F5F7FB;border-radius:20px;width:100%;max-width:920px;max-height:calc(100vh - 48px);display:flex;flex-direction:column;overflow:hidden;box-shadow:0 24px 70px rgba(10,22,46,.35)}
 .sw-lapis-bar{display:grid;grid-template-columns:44px 1fr 44px;align-items:center;gap:6px;padding:8px 10px;background:#fff;border-bottom:1px solid rgba(14,36,74,.08)}
@@ -69,7 +69,7 @@
 .sw-lapis-back svg{width:22px;height:22px}
 .sw-lapis-back:focus-visible{outline:2px solid #F8C000;outline-offset:2px}
 .sw-lapis-isi{overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:16px 18px 22px}
-.ad-foto{background:#fff;border-radius:16px;overflow:hidden;aspect-ratio:16/9;max-height:420px;display:flex;justify-content:center}
+.ad-foto{background:#fff;border-radius:16px;overflow:hidden;aspect-ratio:16/9;max-height:420px;margin:0 auto;display:flex;justify-content:center}
 .ad-foto img{height:100%;width:100%;object-fit:contain}
 .ad-isi{padding:16px 2px 4px;max-width:680px}
 .ad-nama{font-size:24px;font-weight:800;color:var(--navy);letter-spacing:-.02em;line-height:1.2;margin:0}
