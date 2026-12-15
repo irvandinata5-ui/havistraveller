@@ -122,6 +122,8 @@ const ARM_DETAIL={
   legrest:{judul:'Kelas Eksekutif',tagline:'Kursi legrest berjarak lega untuk perjalanan jauh dan malam hari.',panjang:'Kelas eksekutif dengan kursi legrest berjarak lega, cocok untuk perjalanan jauh dan malam hari. Penumpang bisa beristirahat dengan kaki terangkat sepanjang jalan.',cocok:['Perjalanan jauh & malam','Rombongan eksekutif','Wisata premium']}
 };
 const SW_AWAL=location.hash;
+if(/^#sewa-bus/.test(SW_AWAL)){try{history.replaceState(null,'','#umum');}catch(e){}}
+window.addEventListener('hashchange',e=>{if(/#sewa-bus/.test(e.oldURL||'')||/^#sewa-bus/.test(location.hash))e.stopImmediatePropagation();},true);
 function swShell(isi){
   let el=document.getElementById('swHal');
   if(!el){
